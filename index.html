@@ -1,0 +1,868 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Fathima Zahra – Aspiring Software Developer. B.E. Student at PESITM, Shivamogga. Explore my projects, skills, and journey in software development." />
+  <meta name="keywords" content="Fathima Zahra, software developer, portfolio, PESITM, web development, Java, Python" />
+  <meta name="author" content="Fathima Zahra" />
+  <meta property="og:title" content="Fathima Zahra | Aspiring Software Developer" />
+  <meta property="og:description" content="B.E. Student passionate about programming, web development, and building practical projects." />
+  <meta property="og:type" content="website" />
+  <title>Fathima Zahra | Aspiring Software Developer</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- =========================================================
+       NAVIGATION
+  ========================================================== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-bracket">&lt;</span>FZ<span class="logo-bracket">/&gt;</span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#strengths" class="nav-link">Strengths</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <!-- Theme toggle button -->
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle light/dark theme">
+          <i data-lucide="sun" class="theme-icon sun-icon"></i>
+          <i data-lucide="moon" class="theme-icon moon-icon"></i>
+        </button>
+
+        <!-- Mobile hamburger -->
+        <button class="hamburger" id="hamburger" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- =========================================================
+       HERO SECTION
+  ========================================================== -->
+  <section class="hero" id="home">
+    <!-- Animated background blobs -->
+    <div class="hero-bg">
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+      <div class="blob blob-3"></div>
+      <div class="grid-overlay"></div>
+    </div>
+
+    <div class="hero-container">
+      <!-- Left content -->
+      <div class="hero-content">
+        <div class="hero-badge">
+          <i data-lucide="map-pin" class="badge-icon"></i>
+          <span>Shiralakoppa, Shivamogga, Karnataka</span>
+        </div>
+
+        <h1 class="hero-title">
+          Hi, I'm <span class="gradient-text">Fathima Zahra</span>
+        </h1>
+
+        <div class="hero-subtitle-wrapper">
+          <span class="hero-subtitle-static">I'm an </span>
+          <span class="hero-typewriter" id="typewriter"></span>
+        </div>
+
+        <p class="hero-description">
+          A motivated B.E. student passionate about programming, web development,
+          and building practical software. Currently exploring computer science concepts
+          and working toward becoming a skilled software developer.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#projects" class="btn btn-primary">
+            <i data-lucide="code-2"></i>
+            View My Projects
+          </a>
+          <a href="#contact" class="btn btn-outline">
+            <i data-lucide="send"></i>
+            Contact Me
+          </a>
+        </div>
+
+        <!-- Quick stats -->
+        <div class="hero-stats">
+          <div class="stat-item">
+            <span class="stat-number">1</span>
+            <span class="stat-label">Project</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-number">3+</span>
+            <span class="stat-label">Languages</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-number">∞</span>
+            <span class="stat-label">Curiosity</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: profile photo placeholder -->
+      <div class="hero-visual">
+        <div class="profile-card">
+          <div class="profile-photo-wrapper">
+            <!-- Replace src with actual photo path -->
+            <div class="profile-photo-placeholder">
+              <i data-lucide="user" class="profile-icon"></i>
+              <span class="photo-hint">Add your photo here</span>
+            </div>
+            <div class="profile-ring ring-1"></div>
+            <div class="profile-ring ring-2"></div>
+          </div>
+
+          <!-- Floating tags around card -->
+          <div class="float-tag tag-1">
+            <i data-lucide="code"></i> Java
+          </div>
+          <div class="float-tag tag-2">
+            <i data-lucide="terminal"></i> Python
+          </div>
+          <div class="float-tag tag-3">
+            <i data-lucide="globe"></i> HTML/CSS
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="scroll-indicator">
+      <div class="scroll-dot"></div>
+      <span>Scroll down</span>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       ABOUT SECTION
+  ========================================================== -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Get to know me</span>
+        <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+        <p class="section-subtitle">A little background about who I am and what drives me.</p>
+      </div>
+
+      <div class="about-grid">
+        <!-- Left: photo / visual card -->
+        <div class="about-visual reveal">
+          <div class="about-card-visual">
+            <div class="about-photo-placeholder">
+              <i data-lucide="user-circle" class="about-photo-icon"></i>
+            </div>
+            <div class="about-info-badges">
+              <div class="info-badge">
+                <i data-lucide="graduation-cap"></i>
+                <div>
+                  <strong>B.E. Student</strong>
+                  <span>PESITM</span>
+                </div>
+              </div>
+              <div class="info-badge">
+                <i data-lucide="map-pin"></i>
+                <div>
+                  <strong>Location</strong>
+                  <span>Shivamogga, Karnataka</span>
+                </div>
+              </div>
+              <div class="info-badge">
+                <i data-lucide="mail"></i>
+                <div>
+                  <strong>Email</strong>
+                  <span>fathimazahra.63638@gmail.com</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: text content -->
+        <div class="about-content reveal">
+          <h3 class="about-heading">Hello! I'm Fathima Zahra 👋</h3>
+
+          <p class="about-text">
+            I'm a motivated engineering student currently pursuing my B.E. at
+            <strong>PESITM – Institute of Technology and Management</strong>,
+            Shivamogga, Karnataka. I'm passionate about programming, computer science,
+            and web development.
+          </p>
+
+          <p class="about-text">
+            I enjoy learning new technologies, building practical projects, and
+            continuously improving my problem-solving abilities. Every new concept
+            I explore feels like unlocking a new tool that I can use to create
+            something meaningful.
+          </p>
+
+          <p class="about-text">
+            My goal is to grow into a skilled software developer and gain real-world
+            industry experience. I believe in learning by doing — which is why I'm
+            already working on <strong>SmartLearn TV</strong>, an educational
+            platform project, while still in my early semesters.
+          </p>
+
+          <div class="about-highlights">
+            <div class="highlight-chip">
+              <i data-lucide="book-open"></i> Continuous Learner
+            </div>
+            <div class="highlight-chip">
+              <i data-lucide="cpu"></i> Problem Solver
+            </div>
+            <div class="highlight-chip">
+              <i data-lucide="users"></i> Team Player
+            </div>
+            <div class="highlight-chip">
+              <i data-lucide="target"></i> Goal Oriented
+            </div>
+          </div>
+
+          <a href="#contact" class="btn btn-primary" style="margin-top:1.5rem; display:inline-flex;">
+            <i data-lucide="download"></i> Get In Touch
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       SKILLS SECTION
+  ========================================================== -->
+  <section class="skills section" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">What I work with</span>
+        <h2 class="section-title">My <span class="gradient-text">Skills</span></h2>
+        <p class="section-subtitle">Technologies and concepts I've been learning and practicing.</p>
+      </div>
+
+      <!-- Programming Languages -->
+      <div class="skills-category reveal">
+        <h3 class="skills-cat-title">
+          <i data-lucide="code-2"></i> Programming Languages
+        </h3>
+        <div class="skills-grid">
+
+          <div class="skill-card">
+            <div class="skill-icon-wrap skill-c">
+              <span class="skill-letter">C</span>
+            </div>
+            <div class="skill-info">
+              <h4>C Programming</h4>
+              <span class="skill-level level-fundamentals">Fundamentals</span>
+              <div class="skill-bar">
+                <div class="skill-progress" data-width="40"></div>
+              </div>
+              <p class="skill-desc">Variables, loops, arrays, functions, basic problem-solving</p>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-icon-wrap skill-java">
+              <span class="skill-letter">☕</span>
+            </div>
+            <div class="skill-info">
+              <h4>Java</h4>
+              <span class="skill-level level-fundamentals">Fundamentals</span>
+              <div class="skill-bar">
+                <div class="skill-progress" data-width="38"></div>
+              </div>
+              <p class="skill-desc">OOP basics, control flow, classes and objects</p>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-icon-wrap skill-python">
+              <span class="skill-letter">🐍</span>
+            </div>
+            <div class="skill-info">
+              <h4>Python</h4>
+              <span class="skill-level level-fundamentals">Fundamentals</span>
+              <div class="skill-bar">
+                <div class="skill-progress" data-width="35"></div>
+              </div>
+              <p class="skill-desc">Syntax, data types, loops, and simple scripts</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Web Technologies -->
+      <div class="skills-category reveal">
+        <h3 class="skills-cat-title">
+          <i data-lucide="globe"></i> Web Technologies
+        </h3>
+        <div class="skills-grid">
+
+          <div class="skill-card">
+            <div class="skill-icon-wrap skill-html">
+              <span class="skill-letter">H</span>
+            </div>
+            <div class="skill-info">
+              <h4>HTML</h4>
+              <span class="skill-level level-beginner">Beginner</span>
+              <div class="skill-bar">
+                <div class="skill-progress" data-width="45"></div>
+              </div>
+              <p class="skill-desc">Semantic markup, page structure, forms</p>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-icon-wrap skill-css">
+              <span class="skill-letter">C</span>
+            </div>
+            <div class="skill-info">
+              <h4>CSS</h4>
+              <span class="skill-level level-beginner">Beginner</span>
+              <div class="skill-bar">
+                <div class="skill-progress" data-width="40"></div>
+              </div>
+              <p class="skill-desc">Styling, layouts, basic responsiveness</p>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-icon-wrap skill-js">
+              <span class="skill-letter">JS</span>
+            </div>
+            <div class="skill-info">
+              <h4>JavaScript</h4>
+              <span class="skill-level level-beginner">Beginner</span>
+              <div class="skill-bar">
+                <div class="skill-progress" data-width="30"></div>
+              </div>
+              <p class="skill-desc">Variables, DOM basics, event handling</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Core CS Concepts -->
+      <div class="skills-category reveal">
+        <h3 class="skills-cat-title">
+          <i data-lucide="cpu"></i> Core CS Concepts
+        </h3>
+        <div class="concepts-grid">
+          <div class="concept-chip"><i data-lucide="box"></i> Variables &amp; Data Types</div>
+          <div class="concept-chip"><i data-lucide="repeat"></i> Loops &amp; Iteration</div>
+          <div class="concept-chip"><i data-lucide="git-branch"></i> Conditions &amp; Logic</div>
+          <div class="concept-chip"><i data-lucide="layers"></i> Arrays</div>
+          <div class="concept-chip"><i data-lucide="function-square"></i> Functions</div>
+          <div class="concept-chip"><i data-lucide="puzzle"></i> Problem Solving</div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- =========================================================
+       PROJECTS SECTION
+  ========================================================== -->
+  <section class="projects section" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">What I've built</span>
+        <h2 class="section-title">My <span class="gradient-text">Projects</span></h2>
+        <p class="section-subtitle">Real projects I'm working on — and ideas for the future.</p>
+      </div>
+
+      <div class="projects-grid">
+
+        <!-- === FEATURED PROJECT: SmartLearn TV === -->
+        <div class="project-card featured-project reveal">
+          <div class="project-featured-badge">
+            <i data-lucide="star"></i> Featured Project
+          </div>
+
+          <div class="project-card-inner">
+            <!-- Screenshot placeholder -->
+            <div class="project-screenshot">
+              <div class="screenshot-placeholder">
+                <i data-lucide="monitor"></i>
+                <span>SmartLearn TV</span>
+                <small>Add screenshot here</small>
+              </div>
+              <!-- Status badge -->
+              <div class="project-status in-progress">
+                <span class="status-dot"></span>
+                In Progress
+              </div>
+            </div>
+
+            <div class="project-details">
+              <div class="project-category">
+                <i data-lucide="book-open"></i> Educational Learning Platform
+              </div>
+
+              <h3 class="project-title">SmartLearn TV</h3>
+
+              <p class="project-description">
+                A student-focused educational learning platform concept designed to make
+                study materials easier to explore. Features subject and course selection
+                options along with multiple-choice practice questions to help students
+                test their knowledge across different areas of education.
+              </p>
+
+              <div class="project-tech-tags">
+                <span class="tech-tag">HTML</span>
+                <span class="tech-tag">CSS</span>
+                <span class="tech-tag">JavaScript</span>
+              </div>
+
+              <div class="project-links">
+                <a href="#" class="project-link github-link" aria-label="GitHub repository (coming soon)">
+                  <i data-lucide="github"></i>
+                  GitHub <span class="link-note">(coming soon)</span>
+                </a>
+                <a href="#" class="project-link demo-link" aria-label="Live demo (coming soon)">
+                  <i data-lucide="external-link"></i>
+                  Live Demo <span class="link-note">(coming soon)</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- === PLACEHOLDER PROJECT 2 === -->
+        <div class="project-card reveal">
+          <div class="project-card-inner vertical">
+            <div class="project-screenshot small">
+              <div class="screenshot-placeholder">
+                <i data-lucide="folder-open"></i>
+                <span>Future Project</span>
+              </div>
+              <div class="project-status upcoming">
+                <span class="status-dot"></span>
+                Upcoming
+              </div>
+            </div>
+            <div class="project-details">
+              <div class="project-category">
+                <i data-lucide="plus-circle"></i> To Be Added
+              </div>
+              <h3 class="project-title">Your Next Project</h3>
+              <p class="project-description">
+                This placeholder is reserved for your next project. As you continue
+                building and learning, add your work here to showcase your growing skills.
+              </p>
+              <div class="project-tech-tags">
+                <span class="tech-tag placeholder-tag">Coming Soon</span>
+              </div>
+              <div class="project-links">
+                <a href="#" class="project-link github-link disabled">
+                  <i data-lucide="github"></i> GitHub
+                </a>
+                <a href="#" class="project-link demo-link disabled">
+                  <i data-lucide="external-link"></i> Demo
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- === PLACEHOLDER PROJECT 3 === -->
+        <div class="project-card reveal">
+          <div class="project-card-inner vertical">
+            <div class="project-screenshot small">
+              <div class="screenshot-placeholder">
+                <i data-lucide="folder-open"></i>
+                <span>Future Project</span>
+              </div>
+              <div class="project-status upcoming">
+                <span class="status-dot"></span>
+                Upcoming
+              </div>
+            </div>
+            <div class="project-details">
+              <div class="project-category">
+                <i data-lucide="plus-circle"></i> To Be Added
+              </div>
+              <h3 class="project-title">Your Next Project</h3>
+              <p class="project-description">
+                Another slot for a future project. Keep building and exploring —
+                every project you complete is a step toward your developer career.
+              </p>
+              <div class="project-tech-tags">
+                <span class="tech-tag placeholder-tag">Coming Soon</span>
+              </div>
+              <div class="project-links">
+                <a href="#" class="project-link github-link disabled">
+                  <i data-lucide="github"></i> GitHub
+                </a>
+                <a href="#" class="project-link demo-link disabled">
+                  <i data-lucide="external-link"></i> Demo
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       EDUCATION SECTION
+  ========================================================== -->
+  <section class="education section" id="education">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">My academic path</span>
+        <h2 class="section-title">Education <span class="gradient-text">Journey</span></h2>
+        <p class="section-subtitle">My academic background and institutions I've attended.</p>
+      </div>
+
+      <div class="timeline">
+
+        <!-- B.E. -->
+        <div class="timeline-item reveal">
+          <div class="timeline-dot current">
+            <i data-lucide="graduation-cap"></i>
+          </div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <div>
+                <span class="timeline-tag current-tag">Currently Pursuing</span>
+                <h3 class="timeline-title">Bachelor of Engineering (B.E.)</h3>
+                <p class="timeline-institution">
+                  <i data-lucide="building-2"></i>
+                  PESITM – Institute of Technology and Management
+                </p>
+                <p class="timeline-location">
+                  <i data-lucide="map-pin"></i> Shivamogga, Karnataka
+                </p>
+              </div>
+              <div class="timeline-grades">
+                <div class="grade-item">
+                  <span class="grade-label">Sem 1 SGPA</span>
+                  <span class="grade-value">7.1</span>
+                </div>
+                <div class="grade-item">
+                  <span class="grade-label">Sem 2 SGPA</span>
+                  <span class="grade-value">6.8</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- PU -->
+        <div class="timeline-item reveal">
+          <div class="timeline-dot">
+            <i data-lucide="book"></i>
+          </div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <div>
+                <span class="timeline-tag completed-tag">Completed</span>
+                <h3 class="timeline-title">Pre-University (PU)</h3>
+                <p class="timeline-institution">
+                  <i data-lucide="building-2"></i>
+                  KPS Girls College, Shiralakoppa
+                </p>
+                <p class="timeline-location">
+                  <i data-lucide="map-pin"></i> Shiralakoppa, Shivamogga
+                </p>
+              </div>
+              <div class="timeline-grades">
+                <div class="grade-item">
+                  <span class="grade-label">Percentage</span>
+                  <span class="grade-value">78%</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- SSLC -->
+        <div class="timeline-item reveal">
+          <div class="timeline-dot">
+            <i data-lucide="book-open"></i>
+          </div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <div>
+                <span class="timeline-tag completed-tag">Completed</span>
+                <h3 class="timeline-title">SSLC (10th Standard)</h3>
+                <p class="timeline-institution">
+                  <i data-lucide="building-2"></i>
+                  KPS Girls School, Shiralakoppa
+                </p>
+                <p class="timeline-location">
+                  <i data-lucide="map-pin"></i> Shiralakoppa, Shivamogga
+                </p>
+              </div>
+              <div class="timeline-grades">
+                <div class="grade-item">
+                  <span class="grade-label">Percentage</span>
+                  <span class="grade-value">77%</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       STRENGTHS SECTION
+  ========================================================== -->
+  <section class="strengths section" id="strengths">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">What I bring</span>
+        <h2 class="section-title">My <span class="gradient-text">Strengths</span></h2>
+        <p class="section-subtitle">The qualities and values I carry into everything I do.</p>
+      </div>
+
+      <div class="strengths-grid">
+
+        <div class="strength-card reveal">
+          <div class="strength-icon-wrap">
+            <i data-lucide="trending-up"></i>
+          </div>
+          <h3>Willingness to Learn</h3>
+          <p>I actively seek out new technologies, concepts, and tools — treating every challenge as a learning opportunity.</p>
+        </div>
+
+        <div class="strength-card reveal">
+          <div class="strength-icon-wrap">
+            <i data-lucide="code-2"></i>
+          </div>
+          <h3>Interest in Programming</h3>
+          <p>Genuinely passionate about programming and software development. I enjoy building things from scratch and seeing them work.</p>
+        </div>
+
+        <div class="strength-card reveal">
+          <div class="strength-icon-wrap">
+            <i data-lucide="shield-check"></i>
+          </div>
+          <h3>Responsible &amp; Adaptable</h3>
+          <p>I take ownership of my tasks and can adapt quickly to new environments, requirements, or team dynamics.</p>
+        </div>
+
+        <div class="strength-card reveal">
+          <div class="strength-icon-wrap">
+            <i data-lucide="message-circle"></i>
+          </div>
+          <h3>Open to Feedback</h3>
+          <p>I value constructive feedback and use it to improve. I believe honest input from others is one of the fastest ways to grow.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       CONTACT SECTION
+  ========================================================== -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Let's connect</span>
+        <h2 class="section-title">Get In <span class="gradient-text">Touch</span></h2>
+        <p class="section-subtitle">
+          I'm open to internship opportunities, collaborations, and conversations about software development.
+        </p>
+      </div>
+
+      <div class="contact-grid">
+
+        <!-- Left: Contact info -->
+        <div class="contact-info reveal">
+          <h3 class="contact-info-title">Let's talk!</h3>
+          <p class="contact-info-desc">
+            Whether you have a project in mind, an opportunity to share, or just want
+            to say hello — I'd love to hear from you.
+          </p>
+
+          <div class="contact-links">
+            <a href="mailto:fathimazahra.63638@gmail.com" class="contact-link-card">
+              <div class="contact-link-icon email-icon">
+                <i data-lucide="mail"></i>
+              </div>
+              <div class="contact-link-text">
+                <span class="contact-link-label">Email</span>
+                <span class="contact-link-value">fathimazahra.63638@gmail.com</span>
+              </div>
+              <i data-lucide="arrow-right" class="contact-arrow"></i>
+            </a>
+
+            <a href="#" class="contact-link-card" aria-label="LinkedIn (add your profile URL)">
+              <div class="contact-link-icon linkedin-icon">
+                <i data-lucide="linkedin"></i>
+              </div>
+              <div class="contact-link-text">
+                <span class="contact-link-label">LinkedIn</span>
+                <span class="contact-link-value">Add your LinkedIn URL</span>
+              </div>
+              <i data-lucide="arrow-right" class="contact-arrow"></i>
+            </a>
+
+            <a href="#" class="contact-link-card" aria-label="GitHub (add your profile URL)">
+              <div class="contact-link-icon github-icon">
+                <i data-lucide="github"></i>
+              </div>
+              <div class="contact-link-text">
+                <span class="contact-link-label">GitHub</span>
+                <span class="contact-link-value">Add your GitHub URL</span>
+              </div>
+              <i data-lucide="arrow-right" class="contact-arrow"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right: Contact form -->
+        <div class="contact-form-wrap reveal">
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <div class="input-wrap">
+                <i data-lucide="user" class="input-icon"></i>
+                <input type="text" id="name" name="name" placeholder="Enter your name" required />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Your Email</label>
+              <div class="input-wrap">
+                <i data-lucide="mail" class="input-icon"></i>
+                <input type="email" id="email" name="email" placeholder="Enter your email" required />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <div class="input-wrap">
+                <i data-lucide="type" class="input-icon"></i>
+                <input type="text" id="subject" name="subject" placeholder="What's this about?" required />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message</label>
+              <div class="input-wrap textarea-wrap">
+                <i data-lucide="message-square" class="input-icon textarea-icon"></i>
+                <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+              </div>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">
+              <i data-lucide="send"></i>
+              Send Message
+            </button>
+
+            <!-- Success message (hidden by default) -->
+            <div class="form-success" id="formSuccess">
+              <i data-lucide="check-circle"></i>
+              Message sent successfully! I'll get back to you soon.
+            </div>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       FOOTER
+  ========================================================== -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-top">
+        <a href="#home" class="footer-logo">
+          <span class="logo-bracket">&lt;</span>FZ<span class="logo-bracket">/&gt;</span>
+        </a>
+        <p class="footer-tagline">Aspiring Software Developer · Building One Project at a Time</p>
+      </div>
+
+      <div class="footer-nav">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <div class="footer-socials">
+        <a href="mailto:fathimazahra.63638@gmail.com" class="social-btn" aria-label="Email">
+          <i data-lucide="mail"></i>
+        </a>
+        <a href="#" class="social-btn" aria-label="LinkedIn (add your URL)">
+          <i data-lucide="linkedin"></i>
+        </a>
+        <a href="#" class="social-btn" aria-label="GitHub (add your URL)">
+          <i data-lucide="github"></i>
+        </a>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© <span id="year"></span> Fathima Zahra. Designed &amp; built by Fathima Zahra.</p>
+        <p class="footer-made-with">
+          Made with <span class="heart">❤️</span> and lots of curiosity.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top button -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i data-lucide="arrow-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
+Completely redesign my existing resume to match the exact visual theme and colour style of my portfolio website.
+
+Design Requirements:
+
+1. Change the entire resume background to a premium dark navy blue and black gradient.
+2. Use beautiful blue and purple glowing gradient effects.
+3. Apply a modern glassmorphism style with transparent dark-blue sections.
+4. Use white and light-grey text for excellent readability.
+5. Use electric blue highlights for headings, section titles, icons and important details.
+6. Add subtle glowing borders and elegant shadows.
+7. Make the overall design look modern, professional, futuristic and premium.
+8. Keep the layout clean, balanced and well-organized.
+9. Use consistent colours throughout every section of the resume.
+10. Make the resume visually match my portfolio website's dark blue futuristic theme.
+
+IMPORTANT:
+
+- Change the complete background and colour scheme, not just the headings.
+- Do not change my name, email, education details, marks, skills, projects or any personal information.
+- Do not remove any existing content.
+- Do not invent new qualifications or achievements.
+- Maintain professional resume formatting.
+- Make it suitable for a software engineering student and portfolio presentation.
+- Ensure the final design is attractive, readable and professional.
